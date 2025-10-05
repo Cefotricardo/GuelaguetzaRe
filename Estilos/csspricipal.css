@@ -1,0 +1,155 @@
+@charset "utf-8";
+body {
+	font: 100%/1.4 Verdana, Arial, Helvetica, sans-serif;
+	background: #42413C;
+	margin: 0;
+	padding: 0;
+	color: #000;
+}
+
+#nav{
+	height: 60px;
+	width: 900px;
+	float: left;
+}
+
+#nav ul {
+	list-style:none:
+	margin: 0px;
+	padding: 0px;
+	list-style: none;
+	margin: 0px;
+}
+
+
+#nav ul li {
+	margin: 0px;	
+}
+
+#nav ul li a {
+	display: block;
+	float: left;
+	height: 50px;
+	width: 112px;
+	font-size: 18px;
+	line-height: 40px;
+	color: #FFF;
+	text-decoration: none;
+	font-family: "Poplar Std";
+}
+
+#nav ul li a:hover{
+	color: #FF0;
+	background-image: url(../imajenes/navjujdsus.jpg);
+	background-repeat: repeat-x;	
+}
+
+
+
+.container {
+	width: 1500px;
+	height: 1200px;
+	margin-top: 0;
+	margin-right: auto;
+	margin-bottom: 0;
+	margin-left: auto;
+	background-image: url(../Imajenes/EStudio-Guelagetza.jpg);
+	background-repeat: repeat-x;
+}
+
+
+.content {
+	height: 1200px;
+	width: 1100px;
+	background-color: #CCC;
+	float: left;
+	margin-right: 20px;
+	margin-left: 200px;
+}
+
+.header{
+	height: 140px;
+	width: 1100px;
+	background-color: #333;
+	float: left;
+}
+
+.banner {
+	float: right;
+	height: 390px;
+	width: 1100px;
+	background-image: url(../Imajenes/baner1100.jpg);
+}
+
+
+
+.article {
+	float: left;
+	height: 500px;
+	width: 1100px;
+	
+}
+
+.footer {
+	float: right;
+	height: 170px;
+	width: 1100px;
+	background-image: url(../Imajenes/footer.jpg);
+	}
+	
+.imajen1 {
+	float: left;
+	height: 243px;
+	width: 366px;
+	
+}
+
+.imajen2 {
+	height: 243px;
+	width: 366px;
+	float: right;
+	
+}
+
+.imajen3 {
+	float: left;
+	height: 243px;
+	width: 366px;
+	
+}
+
+.texto1{
+	float: left;
+	height: 243px;
+	width: 350px;
+	background-color: #CCC;
+	margin-right: 30px;
+	
+}
+
+.texto2 {
+	float: left;
+	height: 243px;
+	width: 350px;
+	background-color: #CCC;
+	margin-right: 20px;
+	
+}
+
+.texto3 {
+	float: right;
+	height: 243px;
+	width: 350px;
+	background-color: #CCC;
+	
+}
+
+
+.logo {
+	float: right;
+	height: 40px;
+	width: 150px;
+	margin-top: 40px;
+	background-image: url(../Imajenes/oaxaclogo1.jpg);
+	
+}
